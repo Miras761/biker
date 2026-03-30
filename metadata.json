@@ -1,0 +1,5 @@
+{
+  "name": "Iron&Leather Biker Store",
+  "description": "A full-fledged online clothing store for bikers with Firebase Auth and Firestore.",
+  "requestFramePermissions": []
+}
